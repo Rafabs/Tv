@@ -64,24 +64,31 @@
    "04/12": [
     { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
     { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E07 - T02" }
+  ],          
+   "05/12": [
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
+    { "horario": "13:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E08 - T02" },
+    { "horario": "14:55", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E05 - T03" },
+    { "horario": "15:45", "label": "LEG", "class": "14", "titulo": "TRINITY - E01 - T01" },
+    { "horario": "16:25", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E01 - T01" }
+  ],     
+   "06/12": [
+    { "horario": "17:45", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E09 - T02" },
+    { "horario": "18:05", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E06 - T03" },
+    { "horario": "18:55", "label": "LEG", "class": "14", "titulo": "TRINITY - E02 - T01" },
+    { "horario": "19:30", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E02 - T01" },
+    { "horario": "20:30", "label": "NAC", "class": "12", "titulo": "FANTÁSTICO" }  
+  ],   
+   "07/12": [
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],   
+   "08/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E10 - T02" },
+    { "horario": "00:25", "label": "LEG", "class": "14", "titulo": "TRINITY - E03 - T01" },
+    { "horario": "00:55", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E03 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
   ],                    
-  "em-breve": [     
-    {
-      "dia": "21/01",
-      "class": "14",
-      "titulo": "TRINITY",
-      "poster": "./imgs/poster-trinity.jpg",
-      "tipo": "Série",
-      "temporada": "T1"
-    },                                                                         
-    {
-      "dia": "03/12",
-      "class": "10",
-      "titulo": "ORGULHO E PRECONCEITO",
-      "poster": "./imgs/poster-orgulho.jpg",
-      "tipo": "Série",
-      "temporada": "T1"
-    },     
+  "em-breve": [        
     {
       "dia": "09/12",
       "class": "16",
