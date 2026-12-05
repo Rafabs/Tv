@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import ProgramItem from '../components/ProgramItem.astro';
 import programacaoData from '../data/programacao.json';
 import '@/styles/global.css';
 
@@ -8,27 +7,38 @@ const datas = Object.keys(programacaoData);
 ---
 
 <Layout title="Programação Lab+ TV">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <div class="container">
-    <h1>Lab+ TV</h1>
-    <div class="slide">
-      <img src="./imgs/capa.jpg" alt="Capa">
-      <div class="film-name">Estréia</div>
-    </div>
-  </div>
+  <main>
+    <header class="container">
+      <p class="eyebrow">SUA PROGRAMAÇÃO, EM UM SÓ LUGAR</p>
+      <h1>Lab+ TV</h1>
+      <div class="slide" aria-label="Destaque da programação">
+        <img src={`${import.meta.env.BASE_URL}imgs/capa.jpg`} alt="Destaque da programação Lab+ TV" />
+        <div class="film-name">Estreia em destaque</div>
+      </div>
+    </header>
 
-<div class="dates-container">
-  {Object.keys(programacaoData).map((key) => (
-    <button 
-      class={key === 'em-breve' ? 'embreve' : 'button'} 
-      data-date={key}
-    >
-      {key.toUpperCase()}
-    </button>
-  ))}
-</div>
-  
-  <div id="programacao"></div>
+    <section class="schedule" aria-label="Grade de programação">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NÃO PERCA NADA</p>
+          <h2>Programação</h2>
+        </div>
+        <span class="live-mark"><span></span> GRADE DA SEMANA</span>
+      </div>
+      <nav class="dates-container" aria-label="Escolha o dia da programação">
+        {datas.map((key) => (
+          <button
+            type="button"
+            class={key === 'em-breve' ? 'embreve' : 'button'}
+            data-date={key}
+          >
+            {key === 'em-breve' ? 'EM BREVE' : key}
+          </button>
+        ))}
+      </nav>
+      <div id="programacao" aria-live="polite"></div>
+    </section>
+  </main>
 
 <script>
     import { initProgramacao } from '../scripts/programacao';

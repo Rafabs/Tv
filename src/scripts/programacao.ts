@@ -3,6 +3,11 @@ import programacaoData from '../data/programacao.json';
 
 type ProgramKeys = keyof typeof programacaoData;
 
+function getPosterUrl(poster: string): string {
+  const fileName = poster.replace(/^\.\/?imgs\//, '');
+  return `${import.meta.env.BASE_URL}imgs/${fileName}`;
+}
+
 export function initProgramacao() {
   const buttons = document.querySelectorAll('.button'); // Pegamos apenas os botões de data
   const display = document.getElementById('programacao');
@@ -66,7 +71,7 @@ function renderProgram(date: string, display: HTMLElement) {
         <ul>
           ${listaDeFilmes.map(item => `
             <li class="filme-poster">
-              <img src="${(item as any).poster}" alt="${item.titulo}">
+              <img src="${getPosterUrl((item as any).poster)}" alt="Pôster de ${item.titulo}" onerror="this.onerror=null;this.src='${import.meta.env.BASE_URL}imgs/poster-default.jpg'">
               <div class="filme-texto">
                 <span class="dia">${(item as any).dia}</span>
                 <span class="class-${item.class}">${item.class}</span>

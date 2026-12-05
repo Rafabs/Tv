@@ -1,239 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
 :root {
-  --neon-pink: #ff008c;
-  --neon-green: #42ca64;
-  --bg-dark: #000;
-  --gradient-rainbow: linear-gradient(270deg, #ff0000, #ff7300, #fffb00, #48ff00, #00ffd5, #002bff, #7a00ff, #ff00c8);
+  color-scheme: dark;
+  font-family: 'DM Sans', sans-serif;
+  --bg: #090a0e;
+  --surface: #111319;
+  --surface-raised: #171a22;
+  --line: rgba(255, 255, 255, .09);
+  --muted: #999daa;
+  --text: #f5f5f7;
+  --accent: #e5ff3f;
+  --pink: #ff4f9a;
 }
+
+* { box-sizing: border-box; }
 
 body {
-  font-family: Arial, sans-serif;
+  min-width: 320px;
   margin: 0;
-  background-color: var(--bg-dark);
-  color: #fff;
-  background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url("/imgs/capa.jpg");
-  background-attachment: fixed;
-  background-position: top center;
-  background-size: cover;
+  color: var(--text);
+  background: radial-gradient(ellipse at 50% -15%, rgba(114, 90, 163, .18), transparent 50%), var(--bg);
 }
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: '';
+  opacity: .16;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E");
+}
+
+.container, .dates-container, #programacao { width: min(100% - 40px, 940px); margin-inline: auto; }
+.container { padding-top: 42px; }
+.eyebrow { margin: 0 0 10px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .16em; }
 
 h1 {
-  text-align: center;
-  font-size: clamp(28px, 5vw, 36px);
-  margin: 20px 0;
-  background: var(--gradient-rainbow);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  font-weight: bold;
+  margin: 0 0 24px;
+  font: 700 clamp(28px, 5vw, 42px)/1 'Space Grotesk', sans-serif;
+  letter-spacing: -.06em;
 }
+h1::after { content: '+'; color: var(--accent); }
 
-/* Container de Programação com Desfoque */
-#programacao {
-  background-color: rgba(70, 70, 70, 0.2);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 15px;
-  padding: 20px;
-  max-width: 80%;
-  margin: 0 auto;
-  max-height: 450px;
-  overflow-y: auto;
-}
-
-/* Listagem */
-#programacao ul { list-style: none; padding: 0; }
-#programacao li { padding: 15px 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-
-/* --- CORES INDICATIVAS (SUA IDENTIDADE) --- */
-
-.horario {
-  color: #42ca64;
-  font-weight: bold;
-  padding: 5px 10px;
-  border: 2px solid #00ff4c;
-  border-radius: 10px;
-  min-width: 60px;
-  text-align: center;
-}
-
-/* Labels de áudio/origem */
-.label-dub, .label-leg, .label-nac {
-  color: #ffffff;
-  padding: 5px 8px;
-  background-color: #7a1600;     
-  border-radius: 5px;
-  font-size: 0.85em;
-}
-
-/* Classificações Etárias */
-.class-livre { background-color: #0ea477; }
-.class-10    { background-color: #0095de; }
-.class-12    { background-color: #ffca00; }
-.class-14    { background-color: #f98300; }
-.class-16    { background-color: #ef2517; }
-.class-18    { background-color: #242424; }
-.class-0     { background-color: #ffffff; color: #000; }
-
-[class^="class-"] {
-  padding: 5px;
-  font-weight: 700;
-  border-radius: 5px;
-  min-width: 26px;
-  text-align: center;
-}
-
-/* Categorias */
-.class-serie      { background-color: rgba(0, 80, 90, 0.5); }
-.class-temporada  { background-color: #000872; }
-.class-filme      { background-color: #501300; }
-
-/* --- FIM DAS CORES INDICATIVAS --- */
-
-.filme {
-  color: #ffffff;
-  font-size: 1.1em;
-  flex: 1;
-}
-
-.filme-separador {
-  border: none;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  margin: 0;
-}
-
-/* Estilo para o pôster reduzido */
-.filme-poster img {
-  width: 115px;          /* Reduzido de 100px para 85px */
-  height: 155px;        /* Altura proporcional para não distorcer */
-  object-fit: cover;    /* Mantém o corte da imagem correto */
-  border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-  margin-right: 15px;   /* Espaço entre imagem e texto */
-  flex-shrink: 0;       /* Impede que o navegador amasse a imagem no mobile */
-}
-
-/* Ajuste no texto para acompanhar o pôster menor */
-.filme-texto {
+.slide {
+  position: relative;
   display: flex;
-  gap: 5px;
-  justify-content: center;
+  min-height: clamp(210px, 35vw, 310px);
+  align-items: end;
+  overflow: hidden;
+  padding: clamp(22px, 5vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  isolation: isolate;
+  background: #1b1721;
+  box-shadow: 0 24px 60px #0005;
 }
+.slide::after { position: absolute; z-index: -1; inset: 0; content: ''; background: linear-gradient(90deg, #090a0eec 0%, #090a0e80 55%, #090a0e05 100%), linear-gradient(0deg, #090a0e70, transparent 65%); }
+.slide img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; opacity: .86; }
+.film-name { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+.film-name::before { content: '◆'; margin-right: 9px; font-size: 9px; }
+.schedule { width: min(100% - 40px, 940px); margin: 44px auto 0; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px; }
+.section-heading .eyebrow { margin-bottom: 7px; }
+.section-heading h2 { margin: 0; font: 600 clamp(23px, 4vw, 30px)/1.1 'Space Grotesk', sans-serif; letter-spacing: -.04em; }
+.live-mark { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 3px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.live-mark span { width: 7px; height: 7px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 12px #ff4f9a99; }
 
-/* Botões de Data */
 .dates-container {
   display: flex;
-  justify-content: center;
-  gap: 15px;
-  padding: 30px 10px;
+  gap: 9px;
+  overflow-x: auto;
+  padding: 26px 0 16px;
+  scrollbar-width: thin;
+  scrollbar-color: #393c46 transparent;
 }
-
-.button {
-  background: #111;
-  color: #fff;
-  border: 1px solid #333;
-  padding: 10px 20px;
-  border-radius: 10px;
+.button, .embreve {
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0 17px;
+  color: #c5c7ce;
+  background: #13151b;
+  border: 1px solid var(--line);
+  border-radius: 999px;
   cursor: pointer;
-  transition: 0.3s;
-  font-weight: bold;
+  font: 600 12px 'DM Sans', sans-serif;
+  letter-spacing: .04em;
+  transition: color .2s, background .2s, border-color .2s, transform .2s;
+}
+.button:hover, .embreve:hover { color: white; border-color: #ffffff50; transform: translateY(-1px); }
+.button.active { color: #11130a; background: var(--accent); border-color: var(--accent); box-shadow: 0 5px 22px #d7f63c24; }
+.embreve { color: #ffb2d2; border-color: #ff4f9a55; background: #ff4f9a12; }
+.embreve.active { color: #180a11; background: var(--pink); border-color: var(--pink); }
+
+#programacao {
+  max-height: 540px;
+  overflow: auto;
+  margin-bottom: 48px;
+  padding: 8px clamp(16px, 4vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #15171d, #101116);
+  box-shadow: 0 18px 50px #0003;
+  scrollbar-color: #444753 transparent;
+  scrollbar-width: thin;
+}
+#programacao:empty { display: none; }
+#programacao ul { margin: 0; padding: 0; list-style: none; }
+#programacao li { display: flex; min-height: 70px; align-items: center; gap: 12px; padding: 14px 0; }
+.filme-separador { height: 1px; margin: 0; border: 0; background: var(--line); }
+.horario { min-width: 66px; padding: 8px 10px; border: 1px solid #ddff0055; border-radius: 9px; color: var(--accent); background: #e5ff3f0c; text-align: center; font: 700 13px 'Space Grotesk', sans-serif; }
+.label-dub, .label-leg, .label-nac { padding: 5px 8px; border-radius: 6px; color: #d5d6dc; background: #ffffff0c; font-size: 10px; font-weight: 700; letter-spacing: .07em; }
+.label-dub { color: #b9a6ff; background: #9e7dff18; }
+.label-leg { color: #80d8ff; background: #44bfff18; }
+.label-nac { color: #ffb977; background: #ffad4c18; }
+[class^='class-'] { display: inline-flex; min-width: 27px; min-height: 25px; align-items: center; justify-content: center; padding: 4px 6px; border-radius: 6px; color: #101116; font-size: 11px; font-weight: 700; }
+.class-livre { background: #63d6a1; }.class-0 { background: #fff; }.class-10 { background: #68c9ff; }.class-12 { background: #f4d45d; }.class-14 { background: #ffad67; }.class-16 { background: #ff716b; }.class-18 { color: #fff; background: #484b55; }
+.filme { flex: 1; color: #ececf0; font-size: 14px; font-weight: 600; line-height: 1.45; }
+.filme-poster { align-items: center; }
+.filme-poster img { width: 84px; height: 118px; flex: 0 0 auto; object-fit: cover; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 20px #0006; }
+.filme-texto { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.filme-texto .filme { flex-basis: 100%; }
+.dia { color: var(--muted); font-size: 12px; }
+.class-serie { color: #b9a6ff !important; background: #9e7dff18 !important; }
+.class-temporada { color: #a8d3ff !important; background: #449bff18 !important; }
+
+::selection { color: #11130a; background: var(--accent); }
+
+@media (max-width: 600px) {
+  .container, .schedule, .dates-container, #programacao { width: calc(100% - 28px); }
+  .container { padding-top: 28px; }
+  .schedule { margin-top: 34px; }
+  h1 { margin-bottom: 18px; }
+  .slide { min-height: 205px; border-radius: 16px; }
+  .dates-container { gap: 7px; padding-top: 19px; }
+  .live-mark { font-size: 8px; }
+  .button, .embreve { min-height: 40px; padding-inline: 14px; }
+  #programacao { max-height: 62vh; padding-inline: 14px; border-radius: 14px; }
+  #programacao li { gap: 8px; }
+  .horario { min-width: 57px; padding-inline: 6px; font-size: 12px; }
+  .filme { font-size: 13px; }
+  .filme-poster img { width: 68px; height: 98px; }
+  .label-dub, .label-leg, .label-nac { padding: 5px 6px; font-size: 9px; }
 }
 
-.button.active {
-  border-color: var(--neon-pink);
-  box-shadow: 0 0 10px var(--neon-pink);
-  background: #1a1a1a;
-}
-
-.embreve {
-  background: var(--gradient-rainbow);
-  color: #000;
-  font-weight: bold;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 10px;
-  cursor: pointer;
-}
-
-/* Scrollbar */
-::-webkit-scrollbar { width: 8px; }
-::-webkit-scrollbar-thumb {
-  background-color: var(--neon-pink);
-  border-radius: 10px;
-}
-
-@media (max-width: 768px) {
-  /* 1. Body: O layout original usa margin/padding para o desktop.
-        Vamos garantir que no mobile o conteúdo use toda a largura. */
-  body {
-    padding: 10px; /* Reduzimos o padding global para dar mais espaço */
-  }
-
-  /* 2. Centralizando o Título */
-  h1 {
-    font-size: 26px;
-    margin: 15px 0;
-    text-align: center;
-  }
-
-  /* 3. Container de Datas: A GRANDE MUDANÇA */
-  .dates-container {
-    display: flex;
-    flex-direction: row; /* Mantém em linha */
-    justify-content: center; /* CENTRALIZA OS BOTÕES NA TELA */
-    flex-wrap: wrap; /* Se não couber, quebra para a linha de baixo */
-    gap: 15px; /* Espaço entre os botões */
-    padding: 20px 0;
-    width: 100%; /* Garante que o container use toda a largura */
-    position: static !important; /* Resolve conflito de posição */
-    margin: 0 auto;
-  }
-
-  /* 4. Botões Proporcionais e o "Em Breve" Consertado */
-  .button, .embreve {
-    /* MATAMOS TODAS AS POSIÇÕES ABSOLUTAS DO GLOBAL */
-    position: static !important; 
-    left: auto !important;
-    right: auto !important;
-    top: auto !important;
-    bottom: auto !important;
-
-    /* Novo tamanho proporcional e confortável para toque */
-    width: auto; /* Deixa o tamanho flutuar com o texto */
-    min-width: 100px; /* Impede que fique muito pequeno */
-    height: 50px; /* Altura de toque confortável */
-    font-size: 16px;
-    margin: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 0 0 auto; /* Impede que diminua */
-  }
-
-  /* 5. Centralizando o Container de Programação */
-  #programacao {
-    max-width: 100%; /* Usa toda a largura disponível */
-    margin: 10px 0 0 0; /* Centralizado horizontalmente via margin global */
-    padding: 15px;
-    border-radius: 12px;
-    box-sizing: border-box; /* Garante que o padding não aumente o tamanho */
-  }
-
-  /* 6. Lista de Filmes: Mais respiro */
-  #programacao li {
-    font-size: 15px;
-    gap: 10px;
-    padding: 15px 0;
-  }
-
-  .horario {
-    font-size: 14px;
-    padding: 5px 8px;
-    min-width: 55px;
-  }
-
-  /* 7. Pôsteres no Mobile */
-  .filme-poster img {
-    width: 70px;
-    height: 105px;
-  }
-}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
