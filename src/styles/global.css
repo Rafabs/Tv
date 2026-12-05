@@ -117,6 +117,7 @@ h1::after { content: '+'; color: var(--accent); }
 [class^='class-'] { display: inline-flex; min-width: 27px; min-height: 25px; align-items: center; justify-content: center; padding: 4px 6px; border-radius: 6px; color: #101116; font-size: 11px; font-weight: 700; }
 .class-livre { background: #63d6a1; }.class-0 { background: #fff; }.class-10 { background: #68c9ff; }.class-12 { background: #f4d45d; }.class-14 { background: #ffad67; }.class-16 { background: #ff716b; }.class-18 { color: #fff; background: #484b55; }
 .filme { flex: 1; color: #ececf0; font-size: 14px; font-weight: 600; line-height: 1.45; }
+.filme { min-width: 0; overflow-wrap: anywhere; }
 .filme-poster { align-items: center; }
 .filme-poster img { width: 84px; height: 118px; flex: 0 0 auto; object-fit: cover; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 20px #0006; }
 .filme-texto { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
@@ -128,20 +129,53 @@ h1::after { content: '+'; color: var(--accent); }
 ::selection { color: #11130a; background: var(--accent); }
 
 @media (max-width: 600px) {
-  .container, .schedule, .dates-container, #programacao { width: calc(100% - 28px); }
-  .container { padding-top: 28px; }
-  .schedule { margin-top: 34px; }
-  h1 { margin-bottom: 18px; }
-  .slide { min-height: 205px; border-radius: 16px; }
-  .dates-container { gap: 7px; padding-top: 19px; }
-  .live-mark { font-size: 8px; }
-  .button, .embreve { min-height: 40px; padding-inline: 14px; }
-  #programacao { max-height: 62vh; padding-inline: 14px; border-radius: 14px; }
-  #programacao li { gap: 8px; }
-  .horario { min-width: 57px; padding-inline: 6px; font-size: 12px; }
-  .filme { font-size: 13px; }
-  .filme-poster img { width: 68px; height: 98px; }
+  .container, .schedule, .dates-container, #programacao { width: calc(100% - 32px); }
+  .container { padding-top: max(24px, env(safe-area-inset-top)); }
+  .eyebrow { font-size: 9px; letter-spacing: .13em; }
+  .schedule { margin-top: 32px; }
+  h1 { margin-bottom: 16px; }
+  .slide { min-height: clamp(190px, 58vw, 260px); padding: 22px; border-radius: 16px; }
+  .slide img { object-position: 58% center; }
+  .film-name { font-size: 10px; }
+  .section-heading { align-items: center; }
+  .section-heading h2 { font-size: 25px; }
+  .live-mark { gap: 6px; font-size: 8px; letter-spacing: .08em; }
+  .dates-container {
+    width: 100%;
+    gap: 8px;
+    margin-inline: 0;
+    padding: 18px 16px 14px;
+    scroll-padding-inline: 16px;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .dates-container::-webkit-scrollbar { display: none; }
+  .button, .embreve { min-height: 44px; padding-inline: 15px; scroll-snap-align: start; }
+  #programacao { max-height: none; overflow: visible; margin-bottom: max(32px, env(safe-area-inset-bottom)); padding: 4px 14px; border-radius: 14px; }
+  #programacao li { min-height: 64px; gap: 7px; padding: 13px 0; }
+  .horario { min-width: 54px; padding: 7px 5px; font-size: 11px; }
+  .filme { font-size: 12px; }
+  .filme-poster { gap: 12px !important; }
+  .filme-poster img { width: 72px; height: 104px; border-radius: 8px; }
+  .filme-texto { min-width: 0; gap: 7px; }
+  .filme-texto .filme { line-height: 1.35; }
+  .dia { font-size: 11px; }
   .label-dub, .label-leg, .label-nac { padding: 5px 6px; font-size: 9px; }
+  .button:focus-visible, .embreve:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+}
+
+@media (max-width: 380px) {
+  .container, .schedule, #programacao { width: calc(100% - 24px); }
+  .section-heading { align-items: flex-end; }
+  .section-heading h2 { font-size: 23px; }
+  .live-mark { font-size: 7px; }
+  #programacao { padding-inline: 10px; }
+  #programacao li:not(.filme-poster) { flex-wrap: wrap; justify-content: flex-start; }
+  #programacao li:not(.filme-poster) .filme { flex-basis: 100%; padding-left: 2px; }
+  .filme-poster { gap: 10px !important; }
+  .filme-poster img { width: 64px; height: 94px; }
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
