@@ -4,6 +4,9 @@ import programacaoData from '../data/programacao.json';
 import '@/styles/global.css';
 
 const datas = Object.keys(programacaoData);
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
 <Layout title="Programação Lab+ TV">
@@ -12,7 +15,7 @@ const datas = Object.keys(programacaoData);
       <p class="eyebrow">SUA PROGRAMAÇÃO, EM UM SÓ LUGAR</p>
       <h1>Lab+ TV</h1>
       <div class="slide" aria-label="Destaque da programação">
-        <img src={`${import.meta.env.BASE_URL}imgs/capa.jpg`} alt="Destaque da programação Lab+ TV" />
+        <img src={`${baseUrl}imgs/capa.jpg`} alt="Destaque da programação Lab+ TV" />
         <div class="film-name">Estreia em destaque</div>
       </div>
     </header>

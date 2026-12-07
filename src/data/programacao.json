@@ -98,14 +98,14 @@
     { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E12 - T02" },
     { "horario": "00:25", "label": "LEG", "class": "14", "titulo": "TRINITY - E05 - T01" },
     { "horario": "00:55", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E05 - T01" },
-    { "horario": "00:55", "label": "NAC", "class": "16", "titulo": "RAULS - E01 - T01" },
+    { "horario": "01:35", "label": "NAC", "class": "16", "titulo": "RAULS - E01 - T01" },
     { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
   ],  
    "11/12": [
     { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E13 - T02" },
     { "horario": "00:25", "label": "LEG", "class": "14", "titulo": "TRINITY - E06 - T01" },
     { "horario": "00:55", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E06 - T01" },
-    { "horario": "00:55", "label": "NAC", "class": "16", "titulo": "RAULS - E02 - T01" },
+    { "horario": "01:35", "label": "NAC", "class": "16", "titulo": "RAULS - E02 - T01" },
     { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
   ],                    
   "em-breve": [        
