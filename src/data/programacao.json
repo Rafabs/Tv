@@ -1,77 +1,4 @@
 {                                      
-   "20/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" },
-    { "horario": "19:50", "label": "DUB", "class": "14", "titulo": "MODERN FAMILY - E17 - T11" },
-    { "horario": "21:10", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E01 - T03" }    
-  ],         
-   "21/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "13:25", "label": "DUB", "class": "14", "titulo": "MODERN FAMILY - E18 - T11" },
-    { "horario": "13:45", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E02 - T03" },
-    { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" }  
-  ],     
-   "22/11": [
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E01 - T01" },
-    { "horario": "20:30", "label": "NAC", "class": "12", "titulo": "FANTÁSTICO" }  
-  ],           
-   "23/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E02 - T01" }
-  ],   
-   "24/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E03 - T01" }
-  ],       
-   "25/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E04 - T01" }
-  ],   
-   "26/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E05 - T01" }
-  ],   
-   "27/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E06 - T01" },
-    { "horario": "19:45", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E03 - T03" }
-  ],    
-   "28/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "13:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E01 - T02" },
-    { "horario": "14:55", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E04 - T03" }
-  ],     
-   "29/11": [
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E02 - T02" },
-    { "horario": "20:30", "label": "NAC", "class": "12", "titulo": "FANTÁSTICO" }  
-  ],  
-   "30/11": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E03 - T02" }
-  ],       
-   "01/12": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E04 - T02" }
-  ],    
-   "02/12": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E05 - T02" }
-  ],    
-   "03/12": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E06 - T02" }
-  ],    
-   "04/12": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "19:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E07 - T02" }
-  ],          
-   "05/12": [
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
-    { "horario": "13:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E08 - T02" },
-    { "horario": "14:55", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E05 - T03" },
-    { "horario": "15:45", "label": "LEG", "class": "14", "titulo": "TRINITY - E01 - T01" },
-    { "horario": "16:25", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E01 - T01" }
-  ],     
    "06/12": [
     { "horario": "17:45", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E09 - T02" },
     { "horario": "18:05", "label": "LEG", "class": "12", "titulo": "PERCY JACKSON E OS OLÍMPIANOS - E06 - T03" },
@@ -107,16 +34,49 @@
     { "horario": "00:55", "label": "LEG", "class": "10", "titulo": "ORGULHO E PRECONCEITO - E06 - T01" },
     { "horario": "01:35", "label": "NAC", "class": "16", "titulo": "RAULS - E02 - T01" },
     { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
-  ],                    
-  "em-breve": [        
-    {
-      "dia": "09/12",
-      "class": "16",
-      "titulo": "RAULS",
-      "poster": "./imgs/poster-rauls.jpg",
-      "tipo": "Série",
-      "temporada": "T1"
-    },       
+  ],   
+   "12/12": [
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
+    { "horario": "13:25", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E14 - T02" },
+    { "horario": "13:50", "label": "LEG", "class": "14", "titulo": "TRINITY - E07 - T01" },
+    { "horario": "14:35", "label": "NAC", "class": "16", "titulo": "RAULS - E03 - T01" }
+  ],       
+   "13/12": [
+    { "horario": "17:45", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E15 - T02" },
+    { "horario": "18:10", "label": "LEG", "class": "12", "titulo": "DIA RUIM" },
+    { "horario": "20:30", "label": "NAC", "class": "12", "titulo": "FANTÁSTICO" }  
+  ],   
+   "14/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E16 - T02" },
+    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E04 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],  
+   "15/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E17 - T02" },
+    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E05 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],   
+   "16/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E18 - T02" },
+    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E06 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],    
+   "17/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E19 - T02" },
+    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E07 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],    
+   "18/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E20 - T02" },
+    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E08 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],    
+   "19/12": [
+    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E20 - T02" },
+    { "horario": "00:30", "label": "LEG", "class": "14", "titulo": "ALÉM DA SOCIEDADE - E01 - T01" },
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+  ],        
+  "em-breve": [               
     {
       "dia": "11/12",
       "class": "12",
