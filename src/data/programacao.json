@@ -12,27 +12,29 @@
    "17/12": [
     { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E19 - T02" },
     { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E07 - T01" },
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
+    { "horario": "18:10", "label": "NAC", "class": "16", "titulo": "RAULS - E08 - T01" },
+    { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" },
+    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E20 - T02" }
   ],    
    "18/12": [
-    { "horario": "00:01", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E20 - T02" },
-    { "horario": "00:30", "label": "NAC", "class": "16", "titulo": "RAULS - E08 - T01" },
-    { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" }
+    { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" },
+    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E21 - T02" }
   ],    
    "19/12": [
     { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" },
-    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E21 - T02" },
+    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E22 - T02" },
     { "horario": "20:25", "label": "LEG", "class": "14", "titulo": "ALÉM DA SOCIEDADE - E01 - T01" }
   ],        
    "20/12": [
-    { "horario": "19:10", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E22 - T02" },
+    { "horario": "19:10", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E01 - T03" },
     { "horario": "19:45", "label": "LEG", "class": "14", "titulo": "ALÉM DA SOCIEDADE - E02 - T01" },
     { "horario": "20:30", "label": "NAC", "class": "12", "titulo": "FANTÁSTICO" }
   ],   
    "21/12": [
     { "horario": "11:45", "label": "NAC", "class": "12", "titulo": "SP1" },
     { "horario": "19:10", "label": "NAC", "class": "12", "titulo": "SP2" },
-    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E01 - T03" },
+    { "horario": "20:00", "label": "DUB", "class": "12", "titulo": "THE OFFICE - E02 - T03" },
     { "horario": "20:25", "label": "LEG", "class": "14", "titulo": "ALÉM DA SOCIEDADE - E03 - T01" }
   ],        
   "em-breve": [                   
